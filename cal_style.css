@@ -1,0 +1,47 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-color: black;
+    font: arial;
+    justify-items: center;
+    justify-content: center;
+    padding: 150px;
+    padding-left: 600px;
+}
+.result{
+    width: 450px;
+    height: 100px;
+    background-color: whitesmoke;
+    border-radius: 3vmin;
+    font-size: 5vmin;
+    align-content: center;
+}
+.claculator{
+    height: 600px;
+    width: 700px;
+}
+.box{
+    border: 7px solid #ffff;
+    height:  100px;
+    width:  100px;
+    background-color: khaki;
+    align-items: center;
+    border-radius: 15px;
+    margin: 5px;
+    font-size: 9vmin;
+    justify-content: center;
+    color: brown;
+}
+.number{
+    height:  100px;
+    width:  100px;
+    background-color: khaki;
+    align-items: center;
+    border-radius: 15px;
+    margin: 5px;
+    font-size: 4vmin;
+    justify-content: center;
+    color: brown;
+}
